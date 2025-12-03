@@ -1,0 +1,1 @@
+# Tugas-Praktik-Klasifikasi-Data-dengan-Support-Vector-Machine-SVM-di-Python-Rifqi-Ridho.
